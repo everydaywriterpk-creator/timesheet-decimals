@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8:20 Is Not 8.20: A Worked Timesheet Week in Decimal Hours</title>
+<meta name="description" content="Follow one real-looking work week from clock times to decimal hours, and see how much the 8:20 = 8.20 mistake costs.">
+<style>
+body{max-width:700px;margin:40px auto;padding:0 18px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;color:#1f2933}
+h1{font-size:1.75em;line-height:1.25}h2{font-size:1.2em;margin-top:1.8em}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #cfd8e3;padding:8px;text-align:right}th:first-child,td:first-child{text-align:left}th{background:#eef3f9}
+a{color:#1d5fbf}
+</style>
+</head>
+<body>
+<h1>8:20 Is Not 8.20: A Worked Timesheet Week in Decimal Hours</h1>
+<p>A clock counts to 60. Payroll math counts to 100. Most timesheet errors come from forgetting that, usually by swapping the colon for a decimal point. Here is one made-up week, worked through line by line, so you can check your own the same way.</p>
+
+<h2>Start with one day</h2>
+<p>Clock in at 8:53 a.m., clock out at 5:11 p.m., with a 35-minute unpaid lunch.</p>
+<ol>
+<li>From 8:53 a.m. to 5:11 p.m. is 8 hours 18 minutes.</li>
+<li>Take off 35 minutes: 7 hours 43 minutes.</li>
+<li>Divide the minutes by 60: 43 / 60 = 0.72.</li>
+<li>The day is 7.72 hours, not 7.43.</li>
+</ol>
+
+<h2>Now the whole week</h2>
+<table>
+<tr><th>Day</th><th>Hours and minutes</th><th>Correct decimal</th><th>Colon swapped for a point</th></tr>
+<tr><td>Monday</td><td>7:43</td><td>7.72</td><td>7.43</td></tr>
+<tr><td>Tuesday</td><td>8:05</td><td>8.08</td><td>8.05</td></tr>
+<tr><td>Wednesday</td><td>7:52</td><td>7.87</td><td>7.52</td></tr>
+<tr><td>Thursday</td><td>8:20</td><td>8.33</td><td>8.20</td></tr>
+<tr><td>Friday</td><td>6:45</td><td>6.75</td><td>6.45</td></tr>
+<tr><td><b>Total</b></td><td><b>38:45</b></td><td><b>38.75</b></td><td><b>37.65</b></td></tr>
+</table>
+<p>The wrong column loses 1.10 hours. At $18 an hour, that is $19.80 missing from one week of pay.</p>
+
+<h2>Two checks that take a few seconds</h2>
+<ul>
+<li><b>Add it both ways.</b> Total the hours and minutes first (38:45), then convert once. It should land within a cent or two of the sum of the daily decimals.</li>
+<li><b>Remember that 6 minutes is one tenth.</b> So 45 minutes has to be more than 0.7. If your sheet says .45, something went wrong.</li>
+</ul>
+
+<h2>When you do not want to divide</h2>
+<p>If you fill in timesheets by hand, print a <a href="https://timecardcalculatornow.com/minutes-to-decimals-chart/">minutes to decimals chart</a> and keep it next to the sheet. Look up the minutes, write the two digits after the point, and move on.</p>
+
+<h2>In a spreadsheet</h2>
+<p>Spreadsheets store time as a fraction of a day. With the start in A2, the end in B2 and the lunch in C2 (typed as 0:35), use <code>=(B2-A2-C2)*24</code> and format the cell as a number. For a shift that crosses midnight, use <code>=(MOD(B2-A2,1)-C2)*24</code>.</p>
+
+<p><small>The names, times and pay rate are invented for the example. Your employer may round punches, so compare with the policy where you work.</small></p>
+</body>
+</html>
